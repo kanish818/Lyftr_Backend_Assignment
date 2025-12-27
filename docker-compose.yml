@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  api:
+    build: .
+    container_name: lyftr_api
+    ports:
+      - "8000:8000"
+    environment:
+      # Pass through webhook secret and optional log level from the host
+      - WEBHOOK_SECRET
+      - LOG_LEVEL
+      - DATABASE_URL=sqlite:////data/app.db
+    volumes:
+      - db_data:/data
+    restart: unless-stopped
+
+volumes:
+  db_data:
+    driver: local
