@@ -1,11 +1,11 @@
 # Lyftr Backend Assignment
 
-This repository contains an implementation of the Lyftr backend
-assignment built with **Python** and **FastAPI**.  It exposes a
-containerised webhook API capable of ingesting WhatsApp‑like messages
-exactly once, listing and filtering stored messages, computing simple
-analytics and exposing operational metrics.  The service can be run
-locally with Docker Compose or directly with Uvicorn.
+This is my take on the Lyftr Backend Assignment: a small, production-style
+FastAPI service that feels like a real webhook pipeline. It accepts
+WhatsApp-like messages exactly once, verifies signatures, stores data in
+SQLite, and exposes clean, debuggable endpoints for listing, stats, health,
+and metrics. It is designed to be easy to run (Docker Compose) and easy to
+inspect (structured JSON logs and Prometheus-friendly metrics).
 
 ## Repository layout
 
